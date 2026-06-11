@@ -2,7 +2,7 @@
 Green Lantern Corps Recyclers
 Automated E-Waste Management System (AEWMS)
 
-Fundamentals of Programming Assignment
+
 """
 
 from datetime import datetime
